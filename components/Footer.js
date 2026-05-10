@@ -26,7 +26,7 @@ const FOOTER_CONTENT = {
         email: "hello@languagego.edu.vn"
     },
     copyright: "© 2026 Language Go Institute. All rights reserved.",
-    logoUrl: "/languagego_logo.png"
+    logoUrl: "./assets/languagego_logo.png"
 };
 
 export default function Footer() {

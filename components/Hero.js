@@ -4,9 +4,10 @@ const HERO_CONTENT = {
     description: "Welcome to Language to Go. A premium English program designed for adults and professionals who want to elevate their communication, career growth, and global mindset.",
     primaryCta: "Begin Your Journey",
     secondaryCta: "Explore Programs",
-    backgroundImage: "https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&q=80&w=2000"
+    backgroundImage: "./assets/fractal2.png"
+    // backgroundImage: "https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&q=80&w=2000"
 };
-
+//color: var(--brand-accent) rgba(94, 231, 63, 0.94)
 export default function Hero() {
     return `
         <section class="hero">
@@ -18,9 +19,9 @@ export default function Hero() {
             <div class="container hero-content">
                 <h1 class="hero-title font-display">
                     ${HERO_CONTENT.titleLine1} <br>
-                    <span class="italic" style="color: var(--brand-accent); text-decoration: underline; text-decoration-color: rgba(190, 18, 60, 0.3); text-underline-offset: 8px;">
+                    <span class="italic" style="color:rgba(234, 20, 187, 0.94); text-decoration: underline; text-decoration-color: rgba(167, 238, 164, 0.94); text-underline-offset: 8px;">
                         ${HERO_CONTENT.titleHighlight}
-                    </span>
+                    </span> 
                 </h1>
                 <p class="hero-description">
                     ${HERO_CONTENT.description}

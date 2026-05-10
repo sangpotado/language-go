@@ -1,6 +1,6 @@
 const images = [
-    "https://images.unsplash.com/photo-1577891729319-f4871c674d41?auto=format&fit=crop&q=80&w=800",
-    "https://images.unsplash.com/photo-1542744173-8e7e53415bb0?auto=format&fit=crop&q=80&w=800",
+    "./assets/fractal8.png",
+    "./assets/fractal9.png",
     "https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&q=80&w=800",
     "https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&q=80&w=800"
 ];

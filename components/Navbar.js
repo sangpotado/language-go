@@ -4,7 +4,7 @@ const NAV_LINKS = [
     { name: 'About Us', href: '#about-us' }
 ];
 
-const LOGO_URL = "/languagego_logo.png";
+const LOGO_URL = "./assets/languagego_logo.png";
 
 export default function Navbar() {
     return `
